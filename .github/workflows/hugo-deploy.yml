@@ -28,7 +28,7 @@ jobs:
       - name: Checkout joinus website
         uses: actions/checkout@v4
         with:
-          repository: huangcx1817/joinus
+          repository: genuineknowledge/joinus
           ref: main
           path: joinus-site
 
